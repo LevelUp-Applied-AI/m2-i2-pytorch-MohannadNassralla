@@ -19,3 +19,10 @@ pip install torch --index-url https://download.pytorch.org/whl/cpu
 **Branch:** `integration-2/pytorch`
 
 **Submit:** PR URL → TalentLMS Unit 8 text field
+## price_jod
+##  area_sqm → size of the property in square meters
+## bedrooms → number of bedrooms
+##  floor → which floor the apartment is on
+## age_years → age of the property
+## distance_to_center_km → distance from city center in kilometers
+
